@@ -1,0 +1,9 @@
+{
+  "name": "hello_plugin",
+  "version": "1.0.0",
+  "entry": "main.py",
+  "display_name": "网格检查示例",
+  "sdk_version": "1.0",
+  "author": "SCR",
+  "description": "演示声明式面板、按钮、菜单、对话框与事件订阅的示例插件"
+}

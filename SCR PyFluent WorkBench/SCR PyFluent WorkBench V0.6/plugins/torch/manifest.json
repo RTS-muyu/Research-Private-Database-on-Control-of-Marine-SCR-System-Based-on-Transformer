@@ -1,0 +1,12 @@
+{
+  "name": "torch_runtime",
+  "version": "2.13.0",
+  "entry": "main.py",
+  "display_name": "Torch 运行时（CUDA）",
+  "sdk_version": "1.0",
+  "author": "SCR",
+  "description": "PyTorch 2.13.0 + CUDA 12.6（含 torchvision / torchaudio）。默认不安装；打开开关后从安装目录离线安装，主程序与面脚本即可 import torch。",
+  "default_enabled": false,
+  "wheels_source": "runtime_bundle/optional/torch",
+  "probe_import": "torch"
+}
