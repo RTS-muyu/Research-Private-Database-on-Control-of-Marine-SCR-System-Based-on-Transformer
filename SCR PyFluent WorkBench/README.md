@@ -205,4 +205,6 @@ powershell -File installer\build_installer.ps1 -Version 0.6
 
 ## 许可证
 
+MIT License
+
 
