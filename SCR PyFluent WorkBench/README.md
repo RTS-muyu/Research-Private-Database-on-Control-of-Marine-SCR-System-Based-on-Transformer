@@ -205,4 +205,4 @@ powershell -File installer\build_installer.ps1 -Version 0.6
 
 ## 许可证
 
-本项目暂未附带开源许可证文件；如需对外发布，请先补充 `LICENSE`。
+
